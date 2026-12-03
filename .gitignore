@@ -1,0 +1,7 @@
+*.slxc
+*.autosave
+*.asv
+slprj/
+codegen/
+.SimulinkProject/
+resources/project/
