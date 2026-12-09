@@ -1,0 +1,69 @@
+
+
+04-Dec-2026 10:21:22 Error using simulink.ui.control.SimulationControls/startPauseContinueButtonPushed
+Invalid setting in '<a href="matlab:open_and_hilite_hyperlink ('gemelo_RT010/PLANTA_RT010/Constant','error')">gemelo_RT010/PLANTA_RT010/Constant</a>' for parameter 'Value'.
+Error in simulink.ui.control.SimulationControls>@(o,e)obj.startPauseContinueButtonPushed()
+Caused by:
+    Error using simulink.Simulation/start
+    Error evaluating parameter <a href="matlab:Simulink.internal.OpenBlockParamsDialog(['gemelo_RT010/PLANTA_RT010/Constant'],'Value');">'Value'</a> in '<a href="matlab:open_and_hilite_hyperlink ('gemelo_RT010/PLANTA_RT010/Constant','error')">gemelo_RT010/PLANTA_RT010/Constant</a>'
+    
+    Error in simulink.ui.control.SimulationControls/startPauseContinueButtonPushed
+    
+    Error in simulink.ui.control.SimulationControls>@(o,e)obj.startPauseContinueButtonPushed()
+        Error using simulink.Simulation/start
+        Unrecognized function or variable 'Y_offset'.
+        
+        Error in simulink.ui.control.SimulationControls/startPauseContinueButtonPushed
+        
+        Error in simulink.ui.control.SimulationControls>@(o,e)obj.startPauseContinueButtonPushed()
+            Error using simulink.Simulation/start
+            Variable 'Y_offset' has been deleted from base workspace.
+            
+            Error in simulink.ui.control.SimulationControls/startPauseContinueButtonPushed
+            
+            Error in simulink.ui.control.SimulationControls>@(o,e)obj.startPauseContinueButtonPushed()
+            Suggested Actions:
+                • Load data from a file into the base workspace. - <a href="matlab:slprivate('robustVarRefHotlink_cb', 'loadFile', 'gemelo_RT010', 'Y_offset')">Fix</a>
+                • Create a new variable. - <a href="matlab:slprivate('robustVarRefHotlink_cb', 'createEntry', 'Y_offset', 'gemelo_RT010', 'base workspace', 'normal', 'Value', 'gemelo_RT010/PLANTA_RT010/Constant', ' ')">Fix</a>
+
+04-Dec-2026 10:21:29 Error using simulink.ui.control.SimulationControls/startPauseContinueButtonPushed
+Invalid setting in '<a href="matlab:open_and_hilite_hyperlink ('gemelo_RT010/PLANTA_RT010/Constant','error')">gemelo_RT010/PLANTA_RT010/Constant</a>' for parameter 'Value'.
+Error in simulink.ui.control.SimulationControls>@(o,e)obj.startPauseContinueButtonPushed()
+Caused by:
+    Error using simulink.Simulation/start
+    Error evaluating parameter <a href="matlab:Simulink.internal.OpenBlockParamsDialog(['gemelo_RT010/PLANTA_RT010/Constant'],'Value');">'Value'</a> in '<a href="matlab:open_and_hilite_hyperlink ('gemelo_RT010/PLANTA_RT010/Constant','error')">gemelo_RT010/PLANTA_RT010/Constant</a>'
+    
+    Error in simulink.ui.control.SimulationControls/startPauseContinueButtonPushed
+    
+    Error in simulink.ui.control.SimulationControls>@(o,e)obj.startPauseContinueButtonPushed()
+        Error using simulink.Simulation/start
+        Unrecognized function or variable 'Y_offset'.
+        
+        Error in simulink.ui.control.SimulationControls/startPauseContinueButtonPushed
+        
+        Error in simulink.ui.control.SimulationControls>@(o,e)obj.startPauseContinueButtonPushed()
+            Error using simulink.Simulation/start
+            Variable 'Y_offset' has been deleted from base workspace.
+            
+            Error in simulink.ui.control.SimulationControls/startPauseContinueButtonPushed
+            
+            Error in simulink.ui.control.SimulationControls>@(o,e)obj.startPauseContinueButtonPushed()
+            Suggested Actions:
+                • Load data from a file into the base workspace. - <a href="matlab:slprivate('robustVarRefHotlink_cb', 'loadFile', 'gemelo_RT010', 'Y_offset')">Fix</a>
+                • Create a new variable. - <a href="matlab:slprivate('robustVarRefHotlink_cb', 'createEntry', 'Y_offset', 'gemelo_RT010', 'base workspace', 'normal', 'Value', 'gemelo_RT010/PLANTA_RT010/Constant', ' ')">Fix</a>
+
+04-Dec-2026 10:34:19 An error occurred during simulation and the simulation was stopped
+Caused by:
+    Derivative of state '1' in block 'gemelo_RT010/PLANTA_RT010/Transfer Fcn' at time 179.0 is not finite. The simulation will be stopped. There may be a singularity in the solution.  If not, try reducing the step size (either by reducing the fixed step size or by tightening the error tolerances)
+
+04-Dec-2026 10:43:09 An error occurred during simulation and the simulation was stopped
+Caused by:
+    Derivative of state '1' in block 'gemelo_RT010/PLANTA_RT010/Transfer Fcn' at time 113.0 is not finite. The simulation will be stopped. There may be a singularity in the solution.  If not, try reducing the step size (either by reducing the fixed step size or by tightening the error tolerances)
+
+04-Dec-2026 10:44:55 An error occurred during simulation and the simulation was stopped
+Caused by:
+    Derivative of state '1' in block 'gemelo_RT010/PLANTA_RT010/Transfer Fcn' at time 101.60000000000001 is not finite. The simulation will be stopped. There may be a singularity in the solution.  If not, try reducing the step size (either by reducing the fixed step size or by tightening the error tolerances)
+
+04-Dec-2026 10:46:48 An error occurred during simulation and the simulation was stopped
+Caused by:
+    Derivative of state '1' in block 'gemelo_RT010/PLANTA_RT010/Transfer Fcn' at time 76.800000000000011 is not finite. The simulation will be stopped. There may be a singularity in the solution.  If not, try reducing the step size (either by reducing the fixed step size or by tightening the error tolerances)
